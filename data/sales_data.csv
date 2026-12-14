@@ -1,0 +1,13 @@
+Order_ID,Customer_Name,Product,Category,Quantity,Unit_Price,Region,Order_Date
+101,Aarav,Laptop,Electronics,2,55000,Delhi,2026-01-05
+102,Priya,Mouse,Accessories,5,500,Mumbai,2026-01-06
+103,Rahul,Keyboard,Accessories,3,1200,Delhi,2026-01-07
+104,Ananya,Monitor,Electronics,2,12000,Noida,2026-01-08
+105,Karan,Headphones,Accessories,4,2500,Delhi,2026-01-09
+106,Meera,Laptop,Electronics,1,55000,Mumbai,2026-01-10
+107,Arjun,Mouse,Accessories,8,500,Noida,2026-01-11
+108,,Keyboard,Accessories,2,1200,Delhi,2026-01-12
+109,Simran,Monitor,Electronics,,12000,Mumbai,2026-01-13
+110,Riya,Headphones,Accessories,3,2500,,2026-01-14
+111,Aarav,Laptop,Electronics,2,55000,Delhi,2026-01-05
+112,Dev,Tablet,Electronics,2,18000,Noida,2026-01-15
